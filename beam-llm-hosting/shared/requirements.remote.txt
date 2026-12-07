@@ -1,4 +1,4 @@
-torch~=2.8.0
+torch~=2.15.0
 torchvision~=0.23.0
 auto-gptq~=0.7.1
 huggingface_hub[hf-transfer]~=0.35.3
